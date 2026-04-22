@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isaiah Gabucan | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio website for Isaiah Gabucan, a Computer Science student focused on Java development, databases, and web technologies."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">IG</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Computer Science Student • OJT Applicant</p>
+          <h1>Isaiah Gabucan</h1>
+          <p class="hero-text">
+            I build clean, practical software with Java, databases, and web technologies.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="Gabucan_Resume.pdf" target="_blank" rel="noreferrer">View Resume</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-card">
+            <p class="panel-label">Based in</p>
+            <h2>Davao City, Philippines</h2>
+          </div>
+          <div class="panel-grid">
+            <div class="mini-card">
+              <span>Primary Focus</span>
+              <strong>Java + Databases</strong>
+            </div>
+            <div class="mini-card">
+              <span>Also Working With</span>
+              <strong>React, Node.js, Next.js</strong>
+            </div>
+            <div class="mini-card">
+              <span>Education</span>
+              <strong>BS Computer Science</strong>
+            </div>
+            <div class="mini-card">
+              <span>Current Goal</span>
+              <strong>Build real-world experience</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="content-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A student developer focused on useful systems, clear structure, and steady improvement.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card">
+            <p>
+              I am a Computer Science student based in Davao City with a strong interest in Java development,
+              database design, and modern web applications.
+            </p>
+          </div>
+          <div class="card stat-card">
+            <div>
+              <span class="stat-label">University</span>
+              <strong>Ateneo de Davao University</strong>
+            </div>
+            <div>
+              <span class="stat-label">Program</span>
+              <strong>Bachelor of Science in Computer Science</strong>
+            </div>
+            <div>
+              <span class="stat-label">Timeline</span>
+              <strong>2023 to 2027</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="content-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Experience turning everyday business needs into working software.</h2>
+        </div>
+        <article class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>AutoTech Center</h3>
+              <p>System Developer / Assistant</p>
+            </div>
+            <span>2024 to 2026</span>
+          </div>
+          <ul class="detail-list">
+            <li>Built internal tools for customer, vehicle, and service information management.</li>
+            <li>Designed database-backed features that improved organization and daily workflow.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="projects" class="content-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>A few projects that show the kind of systems I like building.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <h3>AutoTech Car Care System</h3>
+              <span>2025</span>
+            </div>
+            <p>
+              A Java desktop application built to organize customer records, vehicle information, and service history.
+            </p>
+            <div class="tag-row">
+              <span>Java</span>
+              <span>Desktop App</span>
+              <span>Database Design</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3>Disaster Logistics Optimization System</h3>
+              <span>Ongoing</span>
+            </div>
+            <p>
+              An ongoing thesis project centered on logistics planning and system support for disaster response.
+            </p>
+            <div class="tag-row">
+              <span>Thesis</span>
+              <span>Optimization</span>
+              <span>System Design</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3>School Management System Rebuild</h3>
+              <span>2026</span>
+            </div>
+            <p>
+              A rebuilt school management platform using CodeIgniter 4, PHP, and MySQL with a cleaner MVC structure.
+            </p>
+            <div class="tag-row">
+              <span>CodeIgniter 4</span>
+              <span>PHP</span>
+              <span>MySQL</span>
+              <span>Bootstrap</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies I use across software, web, and database work.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Programming</h3>
+            <div class="tag-row">
+              <span>Java</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>Python</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Web Development</h3>
+            <div class="tag-row">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Next.js</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Databases & Version Control</h3>
+            <div class="tag-row">
+              <span>MySQL</span>
+              <span>PostgreSQL</span>
+              <span>Firebase</span>
+              <span>Git</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Design & Tools</h3>
+            <div class="tag-row">
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>VS Code</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s connect for internship, OJT, or entry-level opportunities.</h2>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:isaiah.gabucan@gmail.com">isaiah.gabucan@gmail.com</a>
+          <a href="tel:+639665376104">09665376104</a>
+          <a href="https://github.com/isaiahctn/" target="_blank" rel="noreferrer">github.com/isaiahctn</a>
+          <p>Davao City, Philippines</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
